@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Detail | Antegra Consulting</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --ante-orange: #E37738;
+            --ante-black: #000000;
+            --ante-white: #FFFFFF;
+            --ante-gray: #F4F4F4;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--ante-white);
+            color: var(--ante-black);
+            line-height: 1.8;
+            padding-top: 80px; /* Matched to header height */
+        }
+
+        /* --- Header Fixes --- */
+        header.top-nav {
+            padding: 0 8%;
+            height: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: #FFFFFF;
+            z-index: 2000;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-weight: 900;
+            font-size: 1.4rem; /* Professional small size */
+            letter-spacing: -1px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: var(--ante-black);
+        }
+
+        .logo span { color: var(--ante-orange); }
+
+        nav a {
+            margin-left: 35px;
+            text-decoration: none;
+            color: var(--ante-black);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            transition: var(--transition);
+        }
+
+        nav a:hover { color: var(--ante-orange); }
+
+        /* --- Article Layout --- */
+        .article-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 8%;
+        }
+
+        .breadcrumb {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .breadcrumb a {
+            color: var(--ante-orange);
+            text-decoration: none;
+        }
+
+        .article-header h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.1;
+            margin-bottom: 15px;
+            font-weight: 800;
+            color: var(--ante-black);
+        }
+
+        .featured-image-box {
+            width: 100%;
+            height: 450px;
+            background: var(--ante-gray);
+            margin: 40px 0;
+            overflow: hidden;
+        }
+
+        .featured-image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .content-body {
+            font-size: 1.15rem;
+            color: #333;
+        }
+
+        .content-body p { margin-bottom: 25px; }
+
+        .drop-cap:first-letter {
+            float: left;
+            font-size: 4.5rem;
+            line-height: 1;
+            padding: 4px 12px 0 0;
+            color: var(--ante-orange);
+            font-weight: 900;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--ante-black);
+            color: var(--ante-white);
+            padding: 80px 8% 40px;
+            margin-top: 100px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr; text-align: center; }
+            .featured-image-box { height: 300px; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="top-nav">
+        <a href="index.html" class="logo">ANTEGRA<span>.</span></a>
+        <nav>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#about">The Founder</a>
+            <a href="index.html#clients">Clients</a>
+            <a href="index.html#insights">Knowledge Hub</a>
+            <a href="index.html#contact" style="color: var(--ante-orange);">Connect</a>
+        </nav>
+    </header>
+
+    <main class="article-container">
+        <nav class="breadcrumb">
+            <a href="index.html#insights">Knowledge Hub</a> / Labor Law Update
+        </nav>
+
+        <article>
+            <header class="article-header">
+                <h1>Navigating Perpu Cipta Kerja: Key Changes for Employers</h1>
+                <p style="color: #666;"><em>Published on March 15, 2024 • 5 min read</em></p>
+            </header>
+
+            <div class="featured-image-box">
+                <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1200&auto=format&fit=crop"
+                    alt="Legal Update">
+            </div>
+
+            <div class="content-body">
+                <p class="drop-cap">A</p>
+                <p>s the Indonesian labor landscape continues to evolve, employers are faced with the challenge of
+                    remaining compliant while maintaining operational agility. The recent shifts brought about by the
+                    Perpu Cipta Kerja represent a critical juncture for HR leaders and business owners alike.</p>
+
+                <h2 style="margin: 40px 0 20px; font-weight: 800;">Strategic Compliance</h2>
+                <p>The updated regulations provide more clarity on severance calculations and contract durations.
+                    However, the interpretation of these rules requires a strategic approach rather than a purely
+                    administrative one. Managing industrial relations in this new era means balancing the legal letter
+                    of the law with the cultural nuances of the Indonesian workforce.</p>
+
+                <p>At Antegra, we believe that the "forward move" of any company is only as strong as the protection of
+                    its human capital. Compliance isn't just about avoiding penalties; it's about building a foundation
+                    of trust that allows your "Pions" to move forward with confidence.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="logo" style="color: white; margin-bottom: 20px;">ANTEGRA<span>.</span></div>
+                <p style="color: #888;">Moving your business forward, one strategic step at a time. Expert integrated HR
+                    management for the modern enterprise.</p>
+            </div>
+            <div>
+                <h4 style="color: var(--ante-orange); margin-bottom: 20px;">LOCATE</h4>
+                <p style="color: #888;">South Quarter Tower C, Level 10<br>Jl. R.A. Kartini Kav. 8<br>Jakarta Selatan
+                    12430</p>
+            </div>
+            <div>
+                <h4 style="color: var(--ante-orange); margin-bottom: 20px;">CONNECT</h4>
+                <p style="color: #888;">admin@antegra.co.id<br>+62 812 8289 2286</p>
+            </div>
+        </div>
+        <div style="border-top: 1px solid #222; padding-top: 30px; font-size: 0.8rem; color: #555;">
+            &copy; 2024 PT Antegra Pakarti Indonesia. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+
+</html>
